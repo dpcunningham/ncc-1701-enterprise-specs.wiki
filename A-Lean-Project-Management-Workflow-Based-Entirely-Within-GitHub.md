@@ -1,17 +1,13 @@
-Welcome to the ncc-1701-enterprise-specs wiki!
+#### Premises:
 
 Productive developers are comfortable using GutHub (and/or GitLab, etc).
 
 - **Issues**, **branches**, and **merges** are the heart of their workflow.
-
--- Issues... 
-
-...are commonly used to report and track bug fixes.
-...can also  be used to specify and track new features 
-
-Simply put, every new feature can start out as a "bug" 
-
-...because it's not yet implemented.
+  - Issues... 
+    - are commonly used to report and track bug fixes.
+    - can also  be used to specify and track new features 
+      - Simply put, every new feature can start out as a "bug" 
+        ...because it's not yet implemented.
 
 
 Branches...
