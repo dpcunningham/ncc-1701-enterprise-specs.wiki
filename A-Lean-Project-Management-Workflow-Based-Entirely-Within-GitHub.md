@@ -1,6 +1,6 @@
 ### Premises:
 
-####Productive developers are comfortable using GutHub (and/or GitLab, etc).
+#### Productive developers are comfortable using GutHub (and/or GitLab, etc).
 
 - **Issues**, **branches**, and **merges** are the heart of their workflow.
   - Issues... 
