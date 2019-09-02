@@ -43,7 +43,7 @@
   - These techniques are no more complex than any other (PITA) project management tool.
 - This provides the powerful primary benefit of not distracting the development team(s).
 
-#### #4: What about using a fancy project management tool that _integrates_ with GitHub?
+#### #4: What about using a fancy (external) project management tool that _integrates_ with GitHub?
   - Leading contenders: Trello & Zenhub:  
     - Both fine products & worthy of consideration...
     - From a business point-of-view, these products were built when GitHub was still an independent open-source startup.
