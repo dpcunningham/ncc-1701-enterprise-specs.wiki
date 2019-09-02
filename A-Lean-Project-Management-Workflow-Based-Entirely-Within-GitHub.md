@@ -26,7 +26,8 @@
 - Most have not used GitHub.  You can [watch this perky 4 minute overview...](https://www.youtube.com/watch?v=s8DCpG1PeaU&feature=youtu.be)
 - Recommendation: take 20 minutes to complete [this exercise](https://guides.github.com/activities/hello-world/) and become an exceptional manager.
 - Typical tools & workflows work top-down to mandate a project management process upon development teams.
-  -  Using an extra layer of tools & processes inflicts a heavy load on developers
+  - Product "roadmaps" are typically created in a high-level project management tool, and then delivered to front-line development teams, who have a mandate to use the tools provided.
+  -  Using an extra layer of tools & processes inflicts a heavy load on developers.
      - More info:  [mental context switching is very expensive](https://medium.com/@ZenHub/how-to-use-github-for-agile-project-management-2c5b0ec1dad6)
 
 
