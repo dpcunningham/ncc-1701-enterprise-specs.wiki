@@ -55,6 +55,6 @@
   - Alternative product offering: GitLab:
     - worthy of consideration...
     - claims to offer a complete DevOps experience;
-    - community feedback (circa 2017-2019) is generally very [favorable](https://www.quora.com/What-is-the-difference-between-Git-and-GitHub), but also yields [caveats](https://www.quora.com/What-are-the-differences-between-GitHub-GitLab/answer/Tobias-G%C3%BCnther-2) w.r.t. performance, bugs, etc.
+    - community feedback (circa 2017-2019) is generally very [favorable](https://www.quora.com/What-are-the-differences-between-GitHub-GitLab), but also yields [caveats](https://www.quora.com/What-are-the-differences-between-GitHub-GitLab/answer/Tobias-G%C3%BCnther-2) w.r.t. performance, bugs, etc.
     - could be a future migration path.
 
