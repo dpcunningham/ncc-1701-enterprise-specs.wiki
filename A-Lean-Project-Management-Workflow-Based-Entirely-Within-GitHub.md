@@ -11,9 +11,9 @@
 
 - _Issues_, _branches_, and _merges_ are the heart of their workflow.
   - **Issues...** 
-    - are commonly used to report and track bug fixes.
-    - can also  be used to specify and track new features 
-      - Simply put, every new feature can start out as a "bug" 
+    - are commonly used to report and track **bug fixes**;
+    - can also  be used to specify and track **new features**; 
+      - Simply put, every new feature can start out as a "bug"; 
         ...because it's not yet implemented.
   - **Branches...**
     - allow developers to change code and experiment without affecting the "working copy" of the software source code on the "master" branch:
