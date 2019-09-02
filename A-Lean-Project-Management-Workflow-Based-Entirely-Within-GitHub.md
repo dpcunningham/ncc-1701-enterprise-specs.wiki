@@ -47,8 +47,8 @@
 #### #4: What about using a fancy project management tool that _integrates_ with GitHub?
   - Leading contenders: Trello & Zenhub:  
     - Both fine products & worthy of consideration...
-    - From a business point-of-view, these products were built when GitHub was still independent open-source.
-    - Unfortunately, they are now both "features" within the Microsoft owned GitHub ecosystem.
+    - From a business point-of-view, these products were built when GitHub was still an independent open-source startup.
+    - Unfortunately, they will now both become "features" within the Microsoft owned GitHub ecosystem.
       - Aphorism: A "feature" is not a "product", and a "product" is not a "company".
       - Microsoft will continue to add features & expand the GitHub ecosystem for enterprise-level objectives.
       - There is simply no sustainable business payoff for Trello and Zenhub in this arena
