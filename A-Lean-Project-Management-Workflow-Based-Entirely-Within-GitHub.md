@@ -2,8 +2,8 @@
 
 *Can we use the natural workflow entirely within the GitHub ecosystem for agile project management?*
 
-- without drowning the front-line developers in a sea of issues 
-- that are a natural expression of normally occurring multiple conflicting priorities?
+- without drowning the front-line developers in a sea of issues... 
+- ...that are a natural expression of normally occurring multiple conflicting priorities?
 
 ### Premises & Argument:
 
