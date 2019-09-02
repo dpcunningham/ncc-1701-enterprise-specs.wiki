@@ -42,6 +42,7 @@
   - I argue "yes", via the simple techniques in section #2 above.
   - These techniques are no more complex than any other (PITA) project management tool.
 - This provides the powerful primary benefit of not distracting the development team(s).
+- This also yields a powerful methodology to harness the (potentially chaotic) power of open source project development to a coordinated set of business priorities.  
 
 #### #4: What about using a fancy (external) project management tool that _integrates_ with GitHub?
   - Leading contenders: Trello & Zenhub:  
