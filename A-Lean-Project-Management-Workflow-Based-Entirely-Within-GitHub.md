@@ -56,5 +56,5 @@
     - worthy of consideration...
     - claims to offer a complete DevOps experience;
     - community feedback (circa 2017-2019) yields caveats w.r.t. performance, bugs, etc.
-    - could be a future migration path;
+    - could be a future migration path.
 
