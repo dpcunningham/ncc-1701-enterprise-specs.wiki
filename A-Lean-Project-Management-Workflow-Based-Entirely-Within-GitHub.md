@@ -1,4 +1,11 @@
-### Premises:
+###  The Question:
+
+*Can we use the natural workflow entirely within the GitHub ecosystem for agile project management?*
+
+- without drowning the front-line developers in a sea of issues 
+- that are a natural expression of normally occurring multiple conflicting priorities?
+
+### Premises & Argument:
 
 #### #1: Productive developers are comfortable using GutHub (and/or GitLab, etc).
 
@@ -30,4 +37,24 @@
   -  Using an extra layer of tools & processes inflicts a heavy load on developers.
      - More info:  [mental context switching is very expensive](https://medium.com/@ZenHub/how-to-use-github-for-agile-project-management-2c5b0ec1dad6)
 
+#### #3: What if we were to flip this process on its head?
+
+- Can teammates on the "design/product/business side" track their priorities in the GitHub ecosystem?
+  - I argue "yes", via the simple techniques in section #2 above.
+  - These techniques are no more complex than any other (PITA) project management tool.
+- This provides the powerful primary benefit of not distracting the development team(s).
+
+#### #4: What about using a fancy project management tool that _integrates_ with GitHub?
+  - Leading contenders: Trello & Zenhub:  
+    - Both fine products & worthy of consideration...
+    - From a business point-of-view, these products were built when GitHub was still independent open-source.
+    - Unfortunately, they are now both "features" within the Microsoft owned GitHub ecosystem.
+      - Aphorism: A "feature" is not a "product", and a "product" is not a "company".
+      - Microsoft will continue to add features & expand the GitHub ecosystem for enterprise-level objectives.
+      - There is simply no sustainable business payoff for Trello and Zenhub in this arena
+  - Alternative product offering: GitLab:
+    - worthy of consideration...
+    - claims to offer a complete DevOps experience;
+    - community feedback (circa 2017-2019) yields caveats w.r.t. performance, bugs, etc.
+    - could be a future migration path;
 
