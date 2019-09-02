@@ -39,7 +39,7 @@
 #### #3: What if we were to flip this process on its head?
 
 - Can teammates on the "design/product/business side" track their priorities in the GitHub ecosystem?
-  - I argue "yes", via the simple techniques in section #2 above.
+  - I argue "yes", via the simple training techniques in section #2 above, and the resources listed in the [`README.md`](https://github.com/dpcunningham/ncc-1701-enterprise-specs) file on the main project page.
   - These techniques are no more complex than any other (PITA) project management tool.
 - This provides the powerful primary benefit of not distracting the development team(s).
 - This also yields a powerful methodology to harness the (potentially chaotic) power of open source project development to a coordinated set of business priorities.  
