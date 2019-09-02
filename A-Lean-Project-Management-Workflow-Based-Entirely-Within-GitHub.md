@@ -13,8 +13,7 @@
   - **Issues...** 
     - are commonly used to report and track **bug fixes**;
     - can also  be used to specify and track **new features**; 
-      - Simply put, every new feature can start out as a "bug"; 
-        - ...because it's not yet implemented.
+      - Simply put: _Every new feature can start out as a "bug" -- because it's not yet implemented._
   - **Branches...**
     - allow developers to change code and experiment without affecting the "working copy" of the software source code on the "master" branch:
     - Examples:
